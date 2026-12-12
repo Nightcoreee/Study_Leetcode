@@ -32,5 +32,10 @@ Repo ghi lại quá trình luyện giải thuật và SQL để chuẩn bị ph�
 │   ├── Select/
 │   ├── Basic_Joins/
 ├── Streak_Leetcode/
+│   ├── 0000-0099/
+│   ├── 0100-0199/
+│   .....
+│   ├── 4000-4099/
+│   ├── 4100-4199/
 └── README.md
 ```
