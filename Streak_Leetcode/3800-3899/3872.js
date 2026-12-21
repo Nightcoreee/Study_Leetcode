@@ -54,3 +54,5 @@ var longestArithmetic = function(nums) {
 
     return ans;
 }; 
+
+console.log(longestArithmetic([9,7,5,10,1]));
