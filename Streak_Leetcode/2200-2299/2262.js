@@ -16,3 +16,5 @@ var appealSum = function(s) {
     }
     return totalAppeal
 };
+
+console.log(appealSum("abbca"));
